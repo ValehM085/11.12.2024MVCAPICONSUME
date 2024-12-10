@@ -1,0 +1,26 @@
+﻿@model AuthorVM
+@{
+    string imageUrl = "https://localhost:7001/Images";
+}
+<div class="container mt-5">
+    <h1 class="text-center">Author Detail</h1>
+</div>
+
+<div class="d-flex">
+    <h1>Name: @Model.Name</h1>
+</div>
+
+<div class="d-flex">
+    <h1>Name: @Model.Surname</h1>
+</div>
+
+<div class="d-flex">
+    <h1>Name: @Model.Age</h1>
+</div>
+
+<div class="d-flex">
+    <img src="@imageUrl/@Model.Image"/>
+</div>
+
+
+<a class="btn btn-secondary" asp-controller="Author" asp-action="Index">Back</a>

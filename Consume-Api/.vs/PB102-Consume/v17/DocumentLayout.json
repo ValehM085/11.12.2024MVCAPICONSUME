@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|c:\\users\\valeh\\desktop\\code pb102\\11.12.2024apimvc-master\\consume-api\\pb102-consume\\areas\\admin\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|solutionrelative:pb102-consume\\areas\\admin\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|c:\\users\\valeh\\desktop\\code pb102\\11.12.2024apimvc-master\\consume-api\\pb102-consume\\areas\\admin\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|solutionrelative:pb102-consume\\areas\\admin\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|c:\\users\\valeh\\desktop\\code pb102\\11.12.2024apimvc-master\\consume-api\\pb102-consume\\areas\\admin\\views\\author\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|solutionrelative:pb102-consume\\areas\\admin\\views\\author\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|c:\\users\\valeh\\desktop\\code pb102\\11.12.2024apimvc-master\\consume-api\\pb102-consume\\areas\\admin\\views\\author\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|solutionrelative:pb102-consume\\areas\\admin\\views\\author\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|c:\\users\\valeh\\desktop\\code pb102\\11.12.2024apimvc-master\\consume-api\\pb102-consume\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{142909B2-1C5F-4C37-9E79-D477AE58CCFA}|PB102-Consume\\PB102-Consume.csproj|solutionrelative:pb102-consume\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CityController.cs",
+              "DocumentMoniker": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Controllers\\CityController.cs",
+              "RelativeDocumentMoniker": "PB102-Consume\\Areas\\Admin\\Controllers\\CityController.cs",
+              "ToolTip": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Controllers\\CityController.cs",
+              "RelativeToolTip": "PB102-Consume\\Areas\\Admin\\Controllers\\CityController.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAkwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T22:50:17.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Views\\Author\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PB102-Consume\\Areas\\Admin\\Views\\Author\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Views\\Author\\Edit.cshtml",
+              "RelativeToolTip": "PB102-Consume\\Areas\\Admin\\Views\\Author\\Edit.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAABMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-10T22:43:20.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "PB102-Consume\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "PB102-Consume\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "ViewState": "AQIAAJoAAAAAAAAAAAAawKgAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T22:31:19.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Views\\Author\\Detail.cshtml",
+              "RelativeDocumentMoniker": "PB102-Consume\\Areas\\Admin\\Views\\Author\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Views\\Author\\Detail.cshtml",
+              "RelativeToolTip": "PB102-Consume\\Areas\\Admin\\Views\\Author\\Detail.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-10T21:48:47.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PB102-Consume\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Valeh\\Desktop\\CODE PB102\\11.12.2024APIMVC-master\\Consume-Api\\PB102-Consume\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PB102-Consume\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAADEAAAAAAAAAAAAIwEYAAABiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-10T20:16:13.161Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
